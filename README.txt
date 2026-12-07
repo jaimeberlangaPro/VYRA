@@ -1,0 +1,5 @@
+VYRA — HYBRID 1.0 PROTOTYPE
+Publish the CONTENTS of this folder in the ROOT of a NEW GitHub repository, e.g. vyra-dj.
+Enable GitHub Pages: Settings > Pages > Deploy from branch > main > /(root).
+Features in this prototype: unified Performance / Library / Session Builder / 16-pad Sampler; local audio import; IndexedDB storage for audio and samples; two playback decks; pitch playback-rate control; 3-band EQ; low-pass filters; equal-power crossfader; basic cue/hot cue/2-second loop; text session export; metadata/session backup.
+Important limitations: this is an early browser prototype, not a professional replacement for Serato/rekordbox. No BPM/key analysis, beatgrid, beat sync, true waveform rendering, quantized loops, complete FX rack, MIDI mapping or guaranteed Mixtrack Platinum FX support. The backup exports metadata and session lists, not audio files. Browser storage can be cleared by iPadOS; keep separate copies of original music. Keep Safari open during use. Test audio behavior on the target iPad.
